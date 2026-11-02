@@ -464,3 +464,7 @@ This repo will provide info for many things, such as:
 ## v0.14.10 alpha [whalebomb]
 - Finish moving content.
 - TODO: fix shotgun not shooting properly, fix shotgun rotation on pickup
+
+## v0.14.11 alpha [whalebomb]
+- Fix shotgun not working properly
+- TODO: fix shotgun killing player
