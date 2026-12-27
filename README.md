@@ -1,7 +1,12 @@
 # Haunted Heist
 Files from the indie game Haunted Heist.\
 This repository was created by the Haunted Heist dev, [@BeanTheAlien](https://github.com/BeanTheAlien/).\
-This is most of the build of the game.
+This is the complete uncompiled build of the game.
+
+# Notice
+Prior to the Real Deal Update, all files were written in Blueprint.\
+The Blueprint build is preserved under the `bp` branch.\
+If the Real Deal Update isn't out yet, you can ignore this message.
 
 # Other Info
 This repo will provide info for many things, such as:
