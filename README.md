@@ -445,3 +445,8 @@ This repo will provide info for many things, such as:
 - Add `GothGirlAboutManor`.
 - TODO: add other sibling widgets
 - TODO: Whalebomb Update (move bloated Player content to `Game Instance` and `Subsystem` (but ss needs cpp, so prolly just gi for now))
+
+## v0.14.8 alpha [Iconic Update]
+- Add a backpack UI indicator.
+- Fix some routing bugs in the player.
+- Change some bag handling.
